@@ -275,7 +275,7 @@ A worse version of /Dark Souls/, especially with the lack of the bonfire system.
 * Denshattack!
 There's a lot to like, especially the vivid art and punchy music, but /Denshattack!/ too often veers into frustration.
 Crashes happen easily, and between unreliable controls, insufficiently clear visual language, and a surfeit of reflex checks, an unpleasantly high proportion of them did not feel like they were reasonably in my control.
-The player should never ask themselves, after losing their entire score in the middle of a score atttack level, whether to restart the whole thing or tab out while the level finishes to keep the collectibles I found before my next attempt? 
+The player should never ask themselves, after losing their entire score in the middle of a score atttack level, whether to restart the whole thing or tab out while the level finishes to keep the collectibles found before their next attempt? 
 People who enjoy replaying levels for perfection will find this more acceptable.
 The story is earnest, but facile.
 
